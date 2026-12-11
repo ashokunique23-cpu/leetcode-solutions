@@ -1,10 +1,17 @@
+# LeetCode Progress Tracker
+
+**Name:** Ashok O
+**SRN:** R25EQ009
+
 | Date | Problem | Topic | Difficulty | Status | Time |
 |---|---|---|---|---|---|
-| Pending | two-sum | arrays-strings | Easy | Local tests passed; online status unverified | Pending |
-| Pending | reverse-string | arrays-strings | Easy | Local tests passed; online status unverified | Pending |
-| Pending | valid-anagram | arrays-strings | Easy | Local tests passed; online status unverified | Pending |
-| Pending | best-time-to-buy-and-sell-stock | arrays-strings | Easy | Local tests passed; online status unverified | Pending |
-| Pending | longest-common-prefix | arrays-strings | Easy | Local tests passed; online status unverified | Pending |
-| Pending | binary-search | basic-algorithms | Easy | Local tests passed; online status unverified | Pending |
-| Pending | move-zeroes | basic-algorithms | Easy | Local tests passed; online status unverified | Pending |
-| Pending | valid-parentheses | stacks | Easy | Local tests passed; online status unverified | Pending |
+| 11-12-2026 | Two Sum | Arrays | Easy | Accepted | Not recorded |
+| 11-12-2026 | Reverse String | Strings | Easy | Accepted | Not recorded |
+| 11-12-2026 | Valid Anagram | Strings | Easy | Accepted | Not recorded |
+| 11-12-2026 | Best Time to Buy and Sell Stock | Arrays | Easy | Accepted | Not recorded |
+| 11-12-2026 | Longest Common Prefix | Strings | Easy | Accepted | Not recorded |
+| 11-12-2026 | Binary Search | Basic Algorithms | Easy | Accepted | Not recorded |
+| 11-12-2026 | Move Zeroes | Basic Algorithms | Easy | Accepted | Not recorded |
+| 11-12-2026 | Valid Parentheses | Stacks | Easy | Accepted | Not recorded |
+
+**Total problems completed: 8/8**
